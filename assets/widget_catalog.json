@@ -1,0 +1,104 @@
+{
+  "widgets": [
+    {
+      "id": "animated_switcher",
+      "name": "AnimatedSwitcher",
+      "category": "Animation",
+      "description": "A widget that animates between two widgets with a fade and scale transition by default.",
+      "shortDescription": "Smooth transitions between widgets",
+      "difficulty": "Intermediate",
+      "useCases": [
+        "Switching between different UI states",
+        "Creating smooth page transitions",
+        "Animated content changes"
+      ],
+      "properties": [
+        {
+          "name": "child",
+          "type": "Widget",
+          "description": "The widget to display"
+        },
+        {
+          "name": "duration",
+          "type": "Duration",
+          "description": "The duration of the transition animation"
+        },
+        {
+          "name": "switchInCurve",
+          "type": "Curve",
+          "description": "The curve for the incoming animation"
+        },
+        {
+          "name": "switchOutCurve",
+          "type": "Curve",
+          "description": "The curve for the outgoing animation"
+        }
+      ],
+      "codeExample": "AnimatedSwitcher(\n  duration: Duration(milliseconds: 300),\n  child: _currentWidget,\n)",
+      "icon": "🔄",
+      "color": "#FF6B6B"
+    },
+    {
+      "id": "layout_builder",
+      "name": "LayoutBuilder",
+      "category": "Layout",
+      "description": "Builds a widget tree that can depend on the parent widget's size. Useful for responsive design.",
+      "shortDescription": "Responsive layout based on available space",
+      "difficulty": "Advanced",
+      "useCases": [
+        "Creating responsive layouts",
+        "Adapting UI based on screen size",
+        "Conditional rendering based on space"
+      ],
+      "properties": [
+        {
+          "name": "builder",
+          "type": "Widget Function(BuildContext, BoxConstraints)",
+          "description": "Builds the widget tree based on constraints"
+        }
+      ],
+      "codeExample": "LayoutBuilder(\n  builder: (context, constraints) {\n    if (constraints.maxWidth > 600) {\n      return WideLayout();\n    } else {\n      return NarrowLayout();\n    }\n  },\n)",
+      "icon": "📐",
+      "color": "#4ECDC4"
+    },
+    {
+      "id": "interactive_viewer",
+      "name": "InteractiveViewer",
+      "category": "Interaction",
+      "description": "A widget that allows the user to pan, zoom, and resize its child widget.",
+      "shortDescription": "Pan, zoom, and resize interactions",
+      "difficulty": "Intermediate",
+      "useCases": [
+        "Image viewers with zoom functionality",
+        "Interactive maps",
+        "Large content that needs navigation"
+      ],
+      "properties": [
+        {
+          "name": "child",
+          "type": "Widget",
+          "description": "The widget to be made interactive"
+        },
+        {
+          "name": "minScale",
+          "type": "double",
+          "description": "Minimum scale factor"
+        },
+        {
+          "name": "maxScale",
+          "type": "double",
+          "description": "Maximum scale factor"
+        },
+        {
+          "name": "panEnabled",
+          "type": "bool",
+          "description": "Whether panning is enabled"
+        }
+      ],
+      "codeExample": "InteractiveViewer(\n  minScale: 0.5,\n  maxScale: 4.0,\n  child: Image.network('image_url'),\n)",
+      "icon": "🔍",
+      "color": "#45B7D1"
+    }
+  ]
+}
+
